@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A responsive image slider library built with HTML, CSS and JavaScript.">
+  <title>Image Slider Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="slider.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="heading">
+      <p class="eyebrow">JAVASCRIPT PROJECT</p>
+      <h1>Image Slider Library</h1>
+      <p class="subtitle">Explore a collection of beautiful places.</p>
+    </header>
+    <section class="slider" aria-label="Image gallery">
+      <div class="slider__viewport">
+        <div class="slider__track" id="sliderTrack">
+          <article class="slide"><img src="images/mountain.jpg" alt="Mountain peaks beside a lake"><div class="slide__caption"><h2>Mountain Escape</h2><p>Find calm among the peaks.</p></div></article>
+          <article class="slide"><img src="images/coast.jpg" alt="Sunny tropical coast and ocean"><div class="slide__caption"><h2>Coastal Dreams</h2><p>Follow the rhythm of the sea.</p></div></article>
+          <article class="slide"><img src="images/forest.jpg" alt="Green forest beneath a warm sky"><div class="slide__caption"><h2>Forest Retreat</h2><p>Reconnect with nature.</p></div></article>
+          <article class="slide"><img src="images/desert.jpg" alt="Golden desert dunes"><div class="slide__caption"><h2>Desert Journey</h2><p>Discover the beauty of open spaces.</p></div></article>
+          <article class="slide"><img src="images/city.jpg" alt="Modern city skyline at sunset"><div class="slide__caption"><h2>City Lights</h2><p>See the city in a new light.</p></div></article>
+        </div>
+      </div>
+      <button class="slider__arrow slider__arrow--prev" id="prevButton" aria-label="Previous slide">&#10094;</button>
+      <button class="slider__arrow slider__arrow--next" id="nextButton" aria-label="Next slide">&#10095;</button>
+      <div class="slider__dots" id="sliderDots" aria-label="Choose a slide"></div>
+    </section>
+    <footer>Use the arrows or navigation dots to browse the gallery.</footer>
+  </main>
+</body>
+</html>
